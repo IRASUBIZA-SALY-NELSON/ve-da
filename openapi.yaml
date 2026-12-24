@@ -1,0 +1,179 @@
+openapi: 3.1.0
+info:
+  title: Veda Cloud API
+  version: 1.0.0
+  description: |
+    Analysis API for the Veda mobile-money scam firewall. v1 matches the Android app as built
+    (RemoteVedaApi). See API_CONTRACT.md for behaviour, privacy rules and conformance cases.
+servers:
+  - url: https://api.zero.vedalabs.rw
+    description: Zero-rated production hostname (agreed with the telco)
+paths:
+  /v1/analyze:
+    post:
+      operationId: analyze
+      summary: Check a message, number, link or USSD code
+      description: |
+        Must answer in well under 5 seconds (client read timeout); target p95 400 ms.
+        Must not store or log the request `content`.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AnalyzeRequest'
+            examples:
+              accidentalDeposit:
+                value:
+                  kind: MESSAGE
+                  content: You have received 50,000 RWF from John. I sent it by mistake, please return it urgently
+                  locale: en
+              ussdTransfer:
+                value:
+                  kind: USSD
+                  content: '*182*1*1*0788123456*5000#'
+                  locale: rw
+      responses:
+        '200':
+          description: Verdict
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Verdict'
+              examples:
+                dangerousMessage:
+                  value:
+                    level: DANGEROUS
+                    risk: 80
+                    reasons: [ACCIDENTAL_DEPOSIT, ASKS_RETURN_MONEY, URGENCY]
+                    decoded: null
+                ussdTransfer:
+                  value:
+                    level: DANGEROUS
+                    risk: 75
+                    reasons: [USSD_TRANSFER]
+                    decoded:
+                      type: TRANSFER
+                      destination: '0788123456'
+                      amountRwf: 5000
+        '400':
+          $ref: '#/components/responses/Error'
+        '401':
+          $ref: '#/components/responses/Error'
+        '429':
+          description: Rate limited
+          headers:
+            Retry-After:
+              description: Seconds to wait
+              schema:
+                type: integer
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '503':
+          $ref: '#/components/responses/Error'
+components:
+  securitySchemes:
+    deviceToken:
+      type: http
+      scheme: bearer
+      description: PLANNED (not sent by the app yet). Issued by POST /v1/devices after Play Integrity attestation.
+  responses:
+    Error:
+      description: Request failed
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+  schemas:
+    AnalyzeRequest:
+      type: object
+      required: [kind, content, locale]
+      properties:
+        kind:
+          type: string
+          enum: [MESSAGE, NUMBER, LINK, USSD]
+        content:
+          type: string
+          minLength: 1
+          maxLength: 2000
+          description: Text to check. Never stored or logged by the server.
+        locale:
+          type: string
+          description: Two-letter language of the phone (rw, fr, en, ...). Treat unknown as en.
+    Verdict:
+      type: object
+      required: [level, risk]
+      properties:
+        level:
+          type: string
+          enum: [SAFE, UNKNOWN, SUSPICIOUS, DANGEROUS]
+          description: Never SAFE merely because something is absent from a list; use UNKNOWN.
+        risk:
+          type: integer
+          minimum: 0
+          maximum: 100
+        reasons:
+          type: array
+          default: []
+          description: Most important first. Unknown codes are ignored by older apps.
+          items:
+            $ref: '#/components/schemas/ReasonCode'
+        decoded:
+          oneOf:
+            - $ref: '#/components/schemas/Decoded'
+            - type: 'null'
+    Decoded:
+      type: object
+      required: [type, destination]
+      properties:
+        type:
+          type: string
+          enum: [TRANSFER, FORWARD]
+        destination:
+          type: string
+          pattern: '^07[2389][0-9]{7}$'
+          description: Rwandan mobile in local form.
+        amountRwf:
+          type: [integer, 'null']
+          minimum: 0
+          description: Omitted or null if the code has no amount.
+    ReasonCode:
+      type: string
+      enum:
+        - ACCIDENTAL_DEPOSIT
+        - ASKS_RETURN_MONEY
+        - ASKS_PIN
+        - URGENCY
+        - PRIZE_OR_FREE_DATA
+        - LINK_IN_MESSAGE
+        - IMPERSONATES_OPERATOR
+        - USSD_TRANSFER
+        - USSD_FORWARDING
+        - UNKNOWN_CODE
+        - STANDARD_CODE
+        - INVALID_CODE
+        - LINK_SHORTENER
+        - LINK_LOOKALIKE
+        - LINK_NOT_SECURE
+        - LINK_SUSPICIOUS_ENDING
+        - LINK_IP_ADDRESS
+        - LINK_SUSPICIOUS_WORDS
+        - LINK_UNVERIFIED
+        - LINK_OFFICIAL
+        - KNOWN_SCAMMER
+        - NUMBER_NOT_LISTED
+        - NUMBER_INVALID
+        - NUMBER_FOREIGN
+        - NOTHING_FOUND
+        # OVERLAY_ON_MOMO exists in the app but is client-only: the server never returns it.
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: string
+          enum: [invalid_request, unauthorized, rate_limited, unavailable]
+        message:
+          type: string

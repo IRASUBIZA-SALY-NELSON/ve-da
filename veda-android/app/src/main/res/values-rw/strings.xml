@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Veda</string>
+    <string name="service_notification_label">Veda Irinda Ubutumwa</string>
+    <string name="service_accessibility_label">Veda Irinda Ecran</string>
+    <string name="accessibility_service_description">Veda yitegereza ecran z\'uburiganya muri WhatsApp, porogaramu ya telefone na porogaramu z\'amafaranga ya telefone, ikakuburira utarahomba. Ntisoma kandi ntibika ibyo wandika.</string>
+
+    <string name="onb_step_counter">Intambwe %1$d kuri %2$d</string>
+    <string name="onb_continue">Komeza</string>
+    <string name="onb_allow">Emeza</string>
+    <string name="onb_not_now">Si ubu</string>
+    <string name="onb_done_thanks">Byakozwe, murakoze</string>
+    <string name="onb_start">Tangira</string>
+    <string name="onb_status_on">Byemewe</string>
+    <string name="onb_status_off">Biracyari</string>
+
+    <string name="welcome1_title">Umurinzi wawe wirinda uburiganya bwa Mobile Money</string>
+    <string name="welcome1_body">Veda ireba amafaranga y\'ibinyoma, guhamagara kw\'abanyabinyoma n\'imiyoboro ishobora kukugirira nabi, ikakuburira utarahomba.</string>
+    <string name="welcome2_title">Ikubuza mbere y\'uko ibintu birenga</string>
+    <string name="welcome2_body">Iyo hari ikintu cy\'ikekwa, Veda ikwereka umuburo munini utukura kandi ikakuvugisha, ukabasha guhagarara ugatekereza.</string>
+    <string name="welcome3_title">Ibanga ryawe ririnzwe</string>
+    <string name="welcome3_body">Veda ntiyigera ibona PIN yawe. Ubutumwa bukekwa ni bwo bwonyine bugenzurwa mu buryo bwizewe, kandi ntibubikwa.</string>
+
+    <string name="perm_alerts_short">Imiburo</string>
+    <string name="perm_alerts_title">Emerera Veda ikuburire</string>
+    <string name="perm_alerts_body">Veda ikeneye kukwereka imiburo, nubwo porogaramu yaba ifunze.</string>
+    <string name="perm_alerts_privacy">Imiburo ije gusa iyo hari akaga.</string>
+
+    <string name="perm_notif_short">Ubutumwa</string>
+    <string name="perm_notif_title">Emerera Veda gusoma ubutumwa bwinjira</string>
+    <string name="perm_notif_body">Ibi bituma Veda ibona SMS na WhatsApp mu kanya zihageze, ikamenya inyemezabwishyu z\'ibinyoma n\'imiyoboro y\'uburiganya.</string>
+    <string name="perm_notif_privacy">Veda ikora gusa ku butumwa bwerekeye amafaranga cyangwa imiyoboro.</string>
+
+    <string name="perm_access_short">Kwitegereza ecran</string>
+    <string name="perm_access_title">Emerera Veda kwitegereza uburiganya ku ecran</string>
+    <string name="perm_access_body">Ibi bituma Veda imenya iyo umuntu agusaba gukanda kode ya USSD, cyangwa iyo hari ikintu gitwikiriye porogaramu yawe ya MoMo.</string>
+    <string name="perm_access_privacy">Veda ntisoma kandi ntibika ibyo wandika, harimo PIN yawe.</string>
+
+    <string name="perm_overlay_short">Umuburo hejuru</string>
+    <string name="perm_overlay_title">Emerera Veda kwerekana umuburo hejuru</string>
+    <string name="perm_overlay_body">Iyo akaga kabonetse, Veda ishobora kwerekana umuburo wuzuye ecran, nubwo waba uri guhamagara cyangwa muri MoMo.</string>
+    <string name="perm_overlay_privacy">Ibi bikorwa gusa iyo hari ikibazo nyacyo.</string>
+
+    <string name="perm_battery_short">Gukanguka</string>
+    <string name="perm_battery_title">Komeza Veda ikanguke</string>
+    <string name="perm_battery_body">Telefone ishyira porogaramu mu bitotsi kugira ngo ibike batiri. Hitamo «Allow» kugira ngo Veda ikurinde umunsi wose.</string>
+    <string name="perm_battery_privacy">Veda yagenewe gukoresha batiri nke.</string>
+
+    <string name="restricted_title">Buto ntikanda?</string>
+    <string name="restricted_body">Fungura amakuru ya porogaramu Veda, kanda ⋮, hitamo «Allow restricted settings», hanyuma garuka wongere ugerageze.</string>
+    <string name="restricted_button">Fungura amakuru ya porogaramu</string>
+
+    <string name="final_title">Byose byiteguye</string>
+    <string name="final_body">Veda yarateguwe. Ibyanditse «Biracyari» uzabyemeza nyuma uhereye ku ipaji nkuru.</string>
+
+    <string name="home_greeting_morning">Mwaramutse</string>
+    <string name="home_greeting_afternoon">Mwiriwe</string>
+    <string name="home_greeting_evening">Mwiriwe neza</string>
+    <string name="home_status_protected">Urarinzwe</string>
+    <string name="home_status_protected_sub">Veda irareba uburiganya kuri iyi telefone.</string>
+    <string name="home_status_partial">Uburinzi ntiruzura</string>
+    <string name="home_status_partial_sub">Uburinzi %1$d kuri %2$d burakora. Emeza ubusigaye kugira ngo urindwe byuzuye.</string>
+    <string name="home_finish_setup">Uzuza igenamiterere</string>
+    <string name="home_protections_title">Uburinzi bwawe</string>
+    <string name="home_turn_on">Bukore</string>
+    <string name="home_activity_title">Ibyabaye vuba</string>
+    <string name="home_activity_empty_title">Nta kibazo</string>
+    <string name="home_activity_empty_body">Nta buriganya bwabonetse. Veda izajya yerekana imiburo yose hano.</string>
+    <string name="home_tip_label">Uburiganya bw\'uyu munsi</string>
+    <string name="home_pin_reminder">Ntukabwire umuntu PIN yawe, ndetse n\'uvuga ko ari uwa MTN.</string>
+
+    <string name="tip1_title">«Nakohereje amafaranga mu makosa»</string>
+    <string name="tip1_body">Amafaranga nyayo agaragara kuri konti yawe. Genzura konti yawe, atari SMS, mbere yo kugira icyo wohereza.</string>
+    <string name="tip2_title">Amafaranga make y\'iyobera</string>
+    <string name="tip2_body">Abanyabinyoma bohereza amafaranga make ngo bagutere icyizere. Ntuzigere ugarura amafaranga kuko hari uwaguhamagaye.</string>
+    <string name="tip3_title">«Ni MTN iguhamagaye»</string>
+    <string name="tip3_body">MTN ntiyigera igusaba PIN yawe. Funga telefone, wihamagarire nimero yemewe.</string>
+    <string name="tip4_title">Kode isomwa kuri telefone</string>
+    <string name="tip4_body">Ntuzigere ukanda kode umuntu agusomera. Zimwe muri kode zohereza amafaranga yawe kuri konti ye.</string>
+    <string name="tip5_title">«Kanda PIN yawe kuri telefone»</string>
+    <string name="tip5_body">Nta mukozi nyawe ugusaba kwandika PIN mu gihe uri guhamagara. Funga telefone.</string>
+    <string name="tip6_title">«Shyiraho iyi porogaramu igufasha»</string>
+    <string name="tip6_body">Porogaramu zemerera abandi kureba ecran yawe zishobora gusiba amafaranga yawe. Ntuzigere ushyiraho porogaramu kuko umuntu abigusabye.</string>
+    <string name="tip7_title">Imiyoboro mu matsinda ya WhatsApp</string>
+    <string name="tip7_body">Ntukande imiyoboro ivuga ibihembo cyangwa internet y\'ubuntu, nubwo yaba iturutse ku muntu uzi. Konti ye ishobora kuba yarinjiwemo.</string>
+
+
+    <string name="level_safe">Nta kibazo kigaragara</string>
+    <string name="level_unknown">Ntibizwi neza</string>
+    <string name="level_suspicious">Wirinde</string>
+    <string name="level_dangerous">Biteje akaga</string>
+    <string name="advice_safe">Nta bimenyetso by\'akaga twabonye. Nubwo bimeze bityo, ntuzigere usangiza umuntu PIN yawe.</string>
+    <string name="advice_unknown">Ntitubizi neza. Ntusangize PIN yawe cyangwa ngo wohereze amafaranga kubera byo.</string>
+    <string name="advice_suspicious">Hagarara ugenzure mbere yo gukora ikintu. Wihamagarire nimero yemewe kugira ngo wemeze.</string>
+    <string name="advice_dangerous">Ntisubize, ntiwohereze amafaranga kandi ntusangize PIN yawe. Risiba kandi, nibishoboka, ribimenyeshe.</string>
+    <string name="result_decoded_title">Icyo iyi kode ikora</string>
+    <string name="result_ussd_transfer">Iyi kode yakohereza amafaranga %1$s RWF kuri %2$s.</string>
+    <string name="result_ussd_transfer_no_amount">Iyi kode yakohereza amafaranga kuri %1$s.</string>
+    <string name="result_ussd_forward">Iyi kode yakohereza guhamagara kwawe kuri %1$s.</string>
+    <string name="result_ussd_forward_no_number">Iyi kode yakohereza guhamagara kwawe kuri indi nimero.</string>
+
+
+    <string name="reason_accidental_deposit">Ivuga ko amafaranga yakohererejwe mu makosa</string>
+    <string name="reason_asks_return">Igusaba gusubiza amafaranga</string>
+    <string name="reason_asks_pin">Igusaba PIN cyangwa umubare w\'ibanga</string>
+    <string name="reason_urgency">Igushyira igitutu cyo gukora vuba</string>
+    <string name="reason_prize">Isezeranya igihembo cyangwa internet y\'ubuntu</string>
+    <string name="reason_link_in_message">Irimo umuyoboro</string>
+    <string name="reason_impersonates">Ikoresha izina rya MTN, Airtel cyangwa MoMo</string>
+    <string name="reason_ussd_transfer">Yohereza amafaranga kuri indi nimero</string>
+    <string name="reason_ussd_forwarding">Yohereza guhamagara cyangwa ubutumwa bwawe ku wundi muntu</string>
+    <string name="reason_unknown_code">Ntitumenya iyi kode</string>
+    <string name="reason_standard_code">Kode isanzwe ya telefone nta kibazo</string>
+    <string name="reason_invalid_code">Ibi ntibigaragara nka kode ya USSD nyayo</string>
+    <string name="reason_link_shortener">Umuyoboro mugufi uhisha aho ujya by\'ukuri</string>
+    <string name="reason_link_lookalike">Wigana urubuga rw\'ikigo nyakuri</string>
+    <string name="reason_link_not_secure">Urubuga ntirurinzwe (nta https)</string>
+    <string name="reason_link_ending">Rukoresha iherezo ry\'aderesi rikunze gukoreshwa n\'abanyabinyoma</string>
+    <string name="reason_link_ip">Rukoresha aderesi y\'imibare aho gukoresha izina nyaryo ry\'urubuga</string>
+    <string name="reason_link_words">Rurimo amagambo nka igihembo, ubuntu cyangwa kugenzura</string>
+    <string name="reason_link_unverified">Ntituzi uru rubuga</string>
+    <string name="reason_link_official">Urubuga rwemewe rwa MTN cyangwa Airtel</string>
+    <string name="reason_known_scammer">Yatangajwe nka nimero y\'umunyabinyoma</string>
+    <string name="reason_number_not_listed">Ntiri ku rutonde rwa nimero zatangajwe</string>
+    <string name="reason_number_invalid">Ibi ntibigaragara nka nimero ya telefone yo mu Rwanda</string>
+    <string name="reason_number_foreign">Nimero yo mu mahanga</string>
+    <string name="reason_nothing_found">Nta bimenyetso by\'akaga</string>
+
+    <string name="source_sms">SMS</string>
+    <string name="source_whatsapp">WhatsApp</string>
+    <string name="source_telegram">Telegram</string>
+    <string name="source_dialer">Clavier ya telefone</string>
+    <string name="source_momo">Porogaramu y\'amafaranga ya telefone</string>
+    <string name="alert_headline">HAGARARA!</string>
+    <string name="alert_subhead">Ibi bisa n\'uburiganya</string>
+    <string name="alert_instruction">Ntiwohereze amafaranga. Ntusangize PIN yawe.</string>
+    <string name="alert_detected_in">Byabonetse muri: %1$s</string>
+    <string name="alert_wait">Soma neza… %1$d</string>
+    <string name="alert_dismiss">Ndahagaze. Murakoze</string>
+    <string name="alert_replay">Umva ukundi</string>
+    <string name="voice_warning">Hagarara! Ibi bisa n\'uburiganya. Ntiwohereze amafaranga kandi ntusangize PIN yawe.</string>
+    <string name="notif_channel_name">Imiburo y\'uburiganya</string>
+    <string name="notif_channel_desc">Imiburo ihutirwa iyo Veda ibonye uburiganya bushoboka.</string>
+    <string name="reason_overlay_on_momo">Indi porogaramu iri gutwikira porogaramu yawe y\'amafaranga ya telefone</string>
+
+    <string name="home_status_paused">Uburinzi bwarahagaze</string>
+    <string name="home_status_paused_sub">Veda ntirareba ubu. Subiza uburinzi kugira ngo urindwe.</string>
+    <string name="home_resume">Subiza uburinzi</string>
+    <string name="settings_title">Igenamiterere</string>
+    <string name="settings_back">Garuka</string>
+    <string name="settings_open">Igenamiterere</string>
+    <string name="settings_protection_title">Uburinzi</string>
+    <string name="settings_protection_on">Veda irareba uburiganya</string>
+    <string name="settings_protection_off">Bwarahagaze. Nturinzwe</string>
+    <string name="settings_watch_title">Ibyo Veda yitegereza</string>
+    <string name="settings_watch_sms">Ubutumwa bwa SMS</string>
+    <string name="settings_watch_whatsapp">Ubutumwa bwa WhatsApp</string>
+    <string name="settings_watch_telegram">Ubutumwa bwa Telegram</string>
+    <string name="settings_watch_dialer">Kode zandikwa kuri clavier ya telefone</string>
+    <string name="settings_watch_overlay">Ibitwikira porogaramu z\'amafaranga ya telefone</string>
+    <string name="settings_language_title">Ururimi</string>
+    <string name="settings_language_body">Veda ikurikiza ururimi rwa telefone yawe. Ushobora guhitamo urundi rwa Veda gusa.</string>
+    <string name="settings_language_button">Hindura ururimi</string>
+    <string name="settings_privacy_title">Ibanga ryawe</string>
+    <string name="settings_history_clear">Siba amateka</string>
+    <string name="settings_setup_again">Subiramo igenamiterere</string>
+    <string name="settings_version">Verisiyo %1$s</string>
+
+    <string name="settings_sound_title">Ijwi ry\'umuburo</string>
+    <string name="settings_sound_value">%1$d%%</string>
+    <string name="settings_sound_body">Uko Veda ivuga cyane iyo ibonye uburiganya. Igihe umuburo uvugwa, Veda ishyira ijwi rya alarm ya telefone yawe kuri uru rugero, hanyuma ikarisubiza uko ryari riri.</string>
+    <string name="settings_sound_test">Gerageza ijwi</string>
+    <string name="home_protections_summary">%1$d kuri %2$d zirakora</string>
+    <string name="settings_theme_title">Isura</string>
+    <string name="settings_theme_light">Urumuri</string>
+    <string name="settings_theme_dark">Umwijima</string>
+    <string name="settings_theme_system">Nka telefone</string>
+
+    <string name="insight_verified_title">Bigaragara ko ari ukuri</string>
+    <string name="insight_verified_body">Inyemezabwishyu ya MoMo ya %1$s RWF%2$s. Uwohereje, imiterere n\'amakuru birahura. Kugira ngo wizere neza, genzura konti yawe ukoresheje *182#.</string>
+    <string name="insight_from">yavuye kuri %1$s</string>
+    <string name="insight_claim_ok_title">Ihuye n\'inyemezabwishyu nyayo</string>
+    <string name="insight_claim_ok_body">Inyemezabwishyu nyayo ya %1$s RWF%2$s yageze saa %3$s. Mbere yo gusubiza amafaranga, genzura konti yawe ukoresheje *182# kandi ukoreshe uburyo bwemewe bwa MoMo bwo gusubiza. Ntuzigere uyasubiza ukoresheje umuyoboro cyangwa kode umuntu agusomera.</string>
+    <string name="insight_claim_name_note">Inyemezabwishyu igaragaza %1$s, ariko ubu butumwa buturutse kuri %2$s.</string>
+    <string name="insight_claim_none_title">Nta nyemezabwishyu ihuye</string>
+    <string name="insight_claim_none_body">Avuga ko yakohereje %1$s RWF, ariko nta nyemezabwishyu y\'ayo mafaranga yageze. Amafaranga ashobora kuba atakugezeho. Genzura konti yawe ukoresheje *182# mbere yo kugira icyo wohereza.</string>
+    <string name="insight_claim_none_body_noamount">Avuga ko yakohereje amafaranga mu makosa, ariko nta nyemezabwishyu ihuye yageze. Genzura konti yawe ukoresheje *182# mbere yo kugira icyo wohereza.</string>
+    <string name="insight_claim_diff_title">Amafaranga ntahura</string>
+    <string name="insight_claim_diff_body">Avuga %2$s RWF, ariko inyemezabwishyu yawe ya nyuma igaragaza %1$s RWF. Genzura konti yawe ukoresheje *182# mbere yo gusubiza ikintu icyo ari cyo cyose.</string>
+    <string name="insight_mismatch_title">Iyi nyemezabwishyu ntabwo ihuye</string>
+    <string name="insight_mismatch_body">%1$s. Genzura konti yawe ukoresheje *182# mbere yo kuyizera.</string>
+    <string name="mm_sender">Ntiyoherejwe n\'uwemewe wa MTN cyangwa Airtel</string>
+    <string name="mm_channel">Inyemezabwishyu nyazo zigera kuri SMS, ntizigera muri porogaramu z\'ubutumwa</string>
+    <string name="mm_txid">Nta nomero y\'igikorwa ifite</string>
+    <string name="mm_link">Irimo umuyoboro</string>
+    <string name="mm_pin">Igusaba PIN yawe</string>
+    <string name="reason_receipt_verified">Ihuye n\'inyemezabwishyu nyayo ya MoMo</string>
+    <string name="reason_no_matching_receipt">Nta nyemezabwishyu ya MoMo ihuye</string>
+    <string name="reason_receipt_mismatch">Amakuru y\'inyemezabwishyu ntahura</string>
+    <string name="settings_privacy_body">Veda irebera gusa ku butumwa bwo muri porogaramu zavuzwe haruguru, kandi yohereza gusa inyandiko isa n\'uburiganya ngo igenzurwe mu buryo bwizewe. Ntisoma PIN yawe kandi ibyo igenzura ntibibikwa. Kugenzura ibivuga ko «byoherejwe mu makosa», ibika akanya gato amafaranga n\'uwohereje ku nyemezabwishyu za MoMo za vuba, mu kwibuka kwa telefone gusa: ntibibikwa, ntibyoherezwa ahandi. Amateka abika gusa itariki, aho byabonetse n\'impamvu, ntabwo abika ubutumwa ubwabwo.</string>
+    <string name="report_button">Menyesha ubu buriganya</string>
+    <string name="report_hint">Byohereza gusa inyandiko y\'ubu butumwa kuri Veda kugira ngo urinde abandi. Ntibyohereza izina ryawe, nimero yawe cyangwa abo mukorana.</string>
+    <string name="report_sending">Biraboherezwa…</string>
+    <string name="report_sent">Murakoze. Byamenyeshejwe.</string>
+    <string name="report_failed">Ntibyashobotse kohereza. Kanda wongere ugerageze.</string>
+</resources>

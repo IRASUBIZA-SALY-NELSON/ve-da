@@ -1,0 +1,22 @@
+{
+  "name": "veda-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Veda cloud API: analyses messages, numbers, links and USSD codes for mobile-money scams.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=db/.env src/index.js",
+    "test": "node --env-file-if-exists=db/.env --test test/*.test.js",
+    "db:setup": "bash db/setup.sh && node --env-file=db/.env src/migrate.js",
+    "db:start": "bash db/start.sh",
+    "db:stop": "bash db/stop.sh",
+    "db:migrate": "node --env-file=db/.env src/migrate.js",
+    "admin": "node --env-file=db/.env src/cli.js"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}

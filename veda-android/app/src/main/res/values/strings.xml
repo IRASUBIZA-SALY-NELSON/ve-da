@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Veda</string>
+    <string name="service_notification_label">Veda Message Guard</string>
+    <string name="service_accessibility_label">Veda Screen Guard</string>
+    <string name="accessibility_service_description">Veda watches for scam screens in WhatsApp, the phone app and mobile money apps, and warns you before you lose money. It never reads or stores what you type.</string>
+
+    <string name="onb_step_counter">Step %1$d of %2$d</string>
+    <string name="onb_continue">Continue</string>
+    <string name="onb_allow">Allow</string>
+    <string name="onb_not_now">Not now</string>
+    <string name="onb_done_thanks">Done, thank you</string>
+    <string name="onb_start">Start</string>
+    <string name="onb_status_on">On</string>
+    <string name="onb_status_off">Not yet</string>
+
+    <string name="welcome1_title">Your guardian against mobile money scams</string>
+    <string name="welcome1_body">Veda watches for fake deposits, fake calls and dangerous links, and warns you before you lose money.</string>
+    <string name="welcome2_title">Stopped the moment it starts</string>
+    <string name="welcome2_body">When something looks wrong, Veda shows a big red warning and speaks to you, so you can stop and think.</string>
+    <string name="welcome3_title">Private by design</string>
+    <string name="welcome3_body">Veda never sees your PIN. Only suspicious messages are checked, securely, and they are not stored.</string>
+
+    <string name="perm_alerts_short">Alerts</string>
+    <string name="perm_alerts_title">Allow Veda to warn you</string>
+    <string name="perm_alerts_body">Veda needs to show you warnings, even when the app is closed.</string>
+    <string name="perm_alerts_privacy">Warnings appear only when there is danger.</string>
+
+    <string name="perm_notif_short">Messages</string>
+    <string name="perm_notif_title">Let Veda read incoming messages</string>
+    <string name="perm_notif_body">This lets Veda see SMS and WhatsApp messages the moment they arrive, so it can spot fake receipts and dangerous links.</string>
+    <string name="perm_notif_privacy">Veda only acts on messages about money or links.</string>
+
+    <string name="perm_access_short">Screen watch</string>
+    <string name="perm_access_title">Let Veda watch for scam screens</string>
+    <string name="perm_access_body">This lets Veda notice when someone asks you to type a USSD code, or when something is drawn over your MoMo app.</string>
+    <string name="perm_access_privacy">Veda never reads or stores what you type, including your PIN.</string>
+
+    <string name="perm_overlay_short">Warning on top</string>
+    <string name="perm_overlay_title">Let Veda show a warning on top</string>
+    <string name="perm_overlay_body">When danger is detected, Veda can show a full-screen warning even during a phone call or inside MoMo.</string>
+    <string name="perm_overlay_privacy">This only happens when there is a real risk.</string>
+
+    <string name="perm_battery_short">Stay awake</string>
+    <string name="perm_battery_title">Keep Veda awake</string>
+    <string name="perm_battery_body">Phones put apps to sleep to save battery. Choose \"Allow\" so Veda can protect you all day.</string>
+    <string name="perm_battery_privacy">Veda is designed to be light on battery.</string>
+
+    <string name="restricted_title">Switch greyed out?</string>
+    <string name="restricted_body">Open Veda\'s App info, tap the ⋮ menu, choose \"Allow restricted settings\", then come back and try again.</string>
+    <string name="restricted_button">Open App info</string>
+
+    <string name="final_title">You\'re ready</string>
+    <string name="final_body">Veda is set up. Anything marked \"Not yet\" can be turned on later from the home screen.</string>
+
+    <string name="home_greeting_morning">Good morning</string>
+    <string name="home_greeting_afternoon">Good afternoon</string>
+    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_status_protected">You\'re protected</string>
+    <string name="home_status_protected_sub">Veda is watching for scams on this phone.</string>
+    <string name="home_status_partial">Protection incomplete</string>
+    <string name="home_status_partial_sub">%1$d of %2$d protections are on. Turn on the rest to be fully covered.</string>
+    <string name="home_finish_setup">Finish setup</string>
+    <string name="home_protections_title">Your protections</string>
+    <string name="home_turn_on">Turn on</string>
+    <string name="home_activity_title">Recent activity</string>
+    <string name="home_activity_empty_title">All quiet</string>
+    <string name="home_activity_empty_body">No scams detected. Veda will show every warning here.</string>
+    <string name="home_tip_label">Scam of the day</string>
+    <string name="home_pin_reminder">Never tell anyone your PIN, not even someone who says they are from MTN.</string>
+
+    <string name="tip1_title">“I sent you money by mistake”</string>
+    <string name="tip1_body">Real transfers show in your balance. Check your balance, not the SMS, before sending anything back.</string>
+    <string name="tip2_title">Small “bait” payments</string>
+    <string name="tip2_body">Scammers send a tiny amount to make you trust them. Never send money back because someone phoned you.</string>
+    <string name="tip3_title">“This is MTN calling”</string>
+    <string name="tip3_body">MTN will never ask for your PIN. Hang up and call the official number yourself.</string>
+    <string name="tip4_title">A code read out over the phone</string>
+    <string name="tip4_body">Never type a code someone dictates. Some codes send your money to their account.</string>
+    <string name="tip5_title">“Type your PIN on the keypad”</string>
+    <string name="tip5_body">No real agent asks you to type your PIN during a call. Hang up.</string>
+    <string name="tip6_title">“Install this helper app”</string>
+    <string name="tip6_body">Apps that let others see your screen can empty your wallet. Never install an app because someone asks you to.</string>
+    <string name="tip7_title">Links in WhatsApp groups</string>
+    <string name="tip7_body">Don\'t tap links about prizes or free data, even from people you know. Their account may be hacked.</string>
+
+
+    <string name="level_safe">Looks safe</string>
+    <string name="level_unknown">Can\'t be sure</string>
+    <string name="level_suspicious">Be careful</string>
+    <string name="level_dangerous">Dangerous</string>
+    <string name="advice_safe">We found no warning signs. Still, never share your PIN with anyone.</string>
+    <string name="advice_unknown">We can\'t be sure about this one. Don\'t share your PIN or send money because of it.</string>
+    <string name="advice_suspicious">Stop and check before you do anything. Call the official number yourself to confirm.</string>
+    <string name="advice_dangerous">Do not reply, do not send money and do not share your PIN. Delete it and, if you can, report it.</string>
+    <string name="result_decoded_title">What this code does</string>
+    <string name="result_ussd_transfer">This code would send %1$s RWF to %2$s.</string>
+    <string name="result_ussd_transfer_no_amount">This code would send money to %1$s.</string>
+    <string name="result_ussd_forward">This code would forward your calls to %1$s.</string>
+    <string name="result_ussd_forward_no_number">This code would forward your calls to another number.</string>
+
+
+    <string name="reason_accidental_deposit">Claims money was sent to you by mistake</string>
+    <string name="reason_asks_return">Asks you to send money back</string>
+    <string name="reason_asks_pin">Asks for your PIN or secret code</string>
+    <string name="reason_urgency">Pushes you to act in a hurry</string>
+    <string name="reason_prize">Promises a prize or free data</string>
+    <string name="reason_link_in_message">Contains a link</string>
+    <string name="reason_impersonates">Uses the name of MTN, Airtel or MoMo</string>
+    <string name="reason_ussd_transfer">Sends money to another number</string>
+    <string name="reason_ussd_forwarding">Redirects your calls or messages to someone else</string>
+    <string name="reason_unknown_code">We don\'t recognise this code</string>
+    <string name="reason_standard_code">A standard phone code with no risk</string>
+    <string name="reason_invalid_code">This doesn\'t look like a valid USSD code</string>
+    <string name="reason_link_shortener">A shortened link hides where it really goes</string>
+    <string name="reason_link_lookalike">Imitates a real company\'s website</string>
+    <string name="reason_link_not_secure">The site is not secure (no https)</string>
+    <string name="reason_link_ending">Uses an address ending often used by scammers</string>
+    <string name="reason_link_ip">Uses a number address instead of a real website name</string>
+    <string name="reason_link_words">Contains words like prize, free or verify</string>
+    <string name="reason_link_unverified">We don\'t know this website</string>
+    <string name="reason_link_official">Official MTN or Airtel website</string>
+    <string name="reason_known_scammer">Reported as a scammer\'s number</string>
+    <string name="reason_number_not_listed">Not in our list of reported numbers</string>
+    <string name="reason_number_invalid">This doesn\'t look like a Rwandan phone number</string>
+    <string name="reason_number_foreign">A foreign number</string>
+    <string name="reason_nothing_found">No warning signs found</string>
+
+    <string name="source_sms">SMS</string>
+    <string name="source_whatsapp">WhatsApp</string>
+    <string name="source_telegram">Telegram</string>
+    <string name="source_dialer">Dial pad</string>
+    <string name="source_momo">Mobile money app</string>
+    <string name="alert_headline">STOP!</string>
+    <string name="alert_subhead">This looks like a scam</string>
+    <string name="alert_instruction">Do not send money. Do not share your PIN.</string>
+    <string name="alert_detected_in">Spotted in: %1$s</string>
+    <string name="alert_wait">Please read… %1$d</string>
+    <string name="alert_dismiss">I will stop. Thank you</string>
+    <string name="alert_replay">Hear it again</string>
+    <string name="voice_warning">Stop! This looks like a scam. Do not send money and do not share your PIN.</string>
+    <string name="notif_channel_name">Scam warnings</string>
+    <string name="notif_channel_desc">Urgent warnings when Veda detects a possible scam.</string>
+    <string name="reason_overlay_on_momo">Another app is drawing on top of your mobile money app</string>
+
+    <string name="home_status_paused">Protection paused</string>
+    <string name="home_status_paused_sub">Veda is not watching right now. Turn it back on to be protected.</string>
+    <string name="home_resume">Turn protection on</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_back">Back</string>
+    <string name="settings_open">Settings</string>
+    <string name="settings_protection_title">Protection</string>
+    <string name="settings_protection_on">Veda is watching for scams</string>
+    <string name="settings_protection_off">Paused. You are not protected</string>
+    <string name="settings_watch_title">What Veda watches</string>
+    <string name="settings_watch_sms">SMS messages</string>
+    <string name="settings_watch_whatsapp">WhatsApp messages</string>
+    <string name="settings_watch_telegram">Telegram messages</string>
+    <string name="settings_watch_dialer">Codes typed on the dial pad</string>
+    <string name="settings_watch_overlay">Overlays on mobile money apps</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_body">Veda follows your phone\'s language. You can choose a different one just for Veda.</string>
+    <string name="settings_language_button">Change language</string>
+    <string name="settings_privacy_title">Your privacy</string>
+    <string name="settings_history_clear">Clear history</string>
+    <string name="settings_setup_again">Run setup again</string>
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="settings_sound_title">Warning sound</string>
+    <string name="settings_sound_value">%1$d%%</string>
+    <string name="settings_sound_body">How loud Veda speaks when it spots a scam. While a warning plays, Veda sets your phone\'s alarm volume to this level, then puts it back.</string>
+    <string name="settings_sound_test">Play test sound</string>
+    <string name="home_protections_summary">%1$d of %2$d on</string>
+    <string name="settings_theme_title">Appearance</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_system">Match phone</string>
+
+    <string name="insight_verified_title">Looks genuine</string>
+    <string name="insight_verified_body">MoMo receipt of %1$s RWF%2$s. The sender, format and details check out. For full certainty, check your balance with *182#.</string>
+    <string name="insight_from">from %1$s</string>
+    <string name="insight_claim_ok_title">Matches a real receipt</string>
+    <string name="insight_claim_ok_body">A genuine receipt for %1$s RWF%2$s arrived at %3$s. Before returning money, check your balance with *182# and use MoMo\'s official reversal. Never return it through a link or a code someone reads out.</string>
+    <string name="insight_claim_name_note">The receipt shows %1$s, but this message came from %2$s.</string>
+    <string name="insight_claim_none_title">No matching receipt</string>
+    <string name="insight_claim_none_body">They say they sent %1$s RWF, but no receipt for that amount has arrived. The money may not have reached you. Check your balance with *182# before sending anything.</string>
+    <string name="insight_claim_none_body_noamount">They say they sent you money by mistake, but no matching receipt has arrived. Check your balance with *182# before sending anything.</string>
+    <string name="insight_claim_diff_title">Amount doesn\'t match</string>
+    <string name="insight_claim_diff_body">They say %2$s RWF, but your latest receipt shows %1$s RWF. Check your balance with *182# before returning anything.</string>
+    <string name="insight_mismatch_title">This receipt doesn\'t add up</string>
+    <string name="insight_mismatch_body">%1$s. Check your balance with *182# before you trust it.</string>
+    <string name="mm_sender">It wasn\'t sent by an official MTN or Airtel sender</string>
+    <string name="mm_channel">Real receipts arrive by SMS, not in chat apps</string>
+    <string name="mm_txid">It has no transaction ID</string>
+    <string name="mm_link">It contains a link</string>
+    <string name="mm_pin">It asks for your PIN</string>
+    <string name="reason_receipt_verified">Matches a genuine MoMo receipt</string>
+    <string name="reason_no_matching_receipt">No matching MoMo receipt found</string>
+    <string name="reason_receipt_mismatch">Receipt details don\'t match</string>
+    <string name="settings_privacy_body">Veda only looks at messages from the apps listed above, and only sends text that looks like a scam to be checked, securely. It never reads your PIN, and what it checks is not stored. To check \"sent by mistake\" claims, it briefly remembers the amount and sender of recent MoMo receipts in the phone\'s memory only: never saved, never uploaded. Your history keeps only the date, where it was seen and why, never the message itself.</string>
+    <string name="report_button">Report this scam</string>
+    <string name="report_hint">Sends only the text of this message to Veda, to help protect others. Not your name, number or contacts.</string>
+    <string name="report_sending">Sending…</string>
+    <string name="report_sent">Thank you. Reported.</string>
+    <string name="report_failed">Could not send. Tap to try again.</string>
+</resources>

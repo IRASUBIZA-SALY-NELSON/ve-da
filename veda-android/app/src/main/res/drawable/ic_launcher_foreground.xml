@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,24 L78,32 L78,54 C78,69 67.5,79 54,85 C40.5,79 30,69 30,54 L30,32 Z" />
+    <!-- V that doubles as a check mark -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M42,47 L51,63 L68,41"
+        android:strokeColor="#FF2B33C7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="7" />
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Scope is deliberately narrow: only phone dialers and mobile-money apps. WhatsApp and SMS are
+  covered by notification access, so this service never reads chat screens.
+  VERIFY the mobile-money package ids against the real Play Store listings before release.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="100"
+    android:packageNames="com.google.android.dialer,com.android.dialer,com.samsung.android.dialer,com.android.contacts,com.android.phone,com.android.server.telecom,rw.mtn.momo,rw.airtel.money" />
